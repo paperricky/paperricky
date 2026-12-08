@@ -1,16 +1,13 @@
-## Hi there 👋
+<p align='center'>Technologies/Skills:</p>
 
-<!--
-**paperricky/paperricky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,cpp,cs,html,css,nodejs,react,git,github,vscode,java,ts,docker,sql,rust,go,kotlin,flutter,angular,vue,php,swift&theme=dark"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<p align="center">
+⭐ If you like my work, consider <b>starring</b> my repositories!<br/>
+<img src="https://komarev.com/ghpvc/?username=sillypaper0-cell&style=flat-square&color=blue"/>
+</p>
