@@ -1,4 +1,4 @@
-<p align='center'>Technologies/Skills:</p>
+<p align='center'>tools i might work with</p>
 
 
 <p align="center">
